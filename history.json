@@ -1,6 +1,630 @@
 {
-  "updated": "2026-12-13T21:41:58.345Z",
+  "updated": "2026-12-14T14:12:16.642Z",
   "listings": [
+    {
+      "title": "2007 Mazda MX-5 Miata Sport Convertible 2D",
+      "year": 2007,
+      "make": "Mazda",
+      "model": "MX-5 Miata Sport Convertible 2D",
+      "chassis": "NC",
+      "trim": "",
+      "price": 6500,
+      "mileage": 150075,
+      "transmission": "Automatic",
+      "engine": "2.0L Gas I4",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Gray",
+      "location": "Gaffney, South Carolina",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/860222788027?_skw=Mazda+Miata&hash=itemc8494611bb:g:3AcAAeSwf55qpJZk",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-11T01:06:11.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-11T01:06:11.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-11T15:10:41.995Z",
+          "p": 6500
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2024 Toyota Land Cruiser 1958 Sport Utility 4D",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Land Cruiser 1958 Sport Utility 4D",
+      "chassis": "J300",
+      "trim": "",
+      "price": 29980,
+      "mileage": 14607,
+      "transmission": "Automatic, 8-Spd w/Sequential Shift",
+      "engine": "2.4L Electric and Gas Hybrid Turbocharged I4",
+      "drivetrain": "Rear Wheel Drive w/4x4",
+      "color": "Gray",
+      "location": "Miami, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/880196194855?_skw=Toyota+Land+Cruiser&hash=itemccefc81227:g:ZuMAAeSwtVlrE1RQ",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-11T00:14:24.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-11T00:14:24.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-11T15:10:41.995Z",
+          "p": 29980
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2020 Toyota Supra 3",
+      "year": 2020,
+      "make": "Toyota",
+      "model": "Supra 3",
+      "chassis": "A90",
+      "trim": "",
+      "price": 65280,
+      "mileage": 350,
+      "transmission": "8-Speed Automatic",
+      "engine": "3.0L Gas Turbocharged I6",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Renaissance Red",
+      "location": "Milford, Michigan",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/920236003701?_skw=Toyota+Supra&hash=itemd642571175:g:CWYAAeSw21hq89Nn",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T12:30:41.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T12:30:41.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-10T03:06:29.669Z",
+          "p": 65280
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "1991 Toyota MR2",
+      "year": 1991,
+      "make": "Toyota",
+      "model": "MR2",
+      "chassis": "SW20",
+      "trim": "",
+      "price": 10500,
+      "mileage": 183000,
+      "transmission": "Manual",
+      "engine": "2.0L Gas I4",
+      "drivetrain": "RWD",
+      "color": "",
+      "location": "Wappingers Falls, New York",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/366870266394?_skw=Toyota+MR2&hash=item556b2c021a:g:DuMAAeSw2QxrFYBy",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T12:21:50.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T12:21:50.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-10T03:06:29.669Z",
+          "p": 11500
+        },
+        {
+          "t": "2026-12-11T15:10:41.995Z",
+          "p": 10500
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2002 Acura NSX 6-Speed",
+      "year": 2002,
+      "make": "Acura",
+      "model": "NSX 6-Speed",
+      "chassis": "NA2",
+      "trim": "",
+      "price": 167500,
+      "mileage": 0,
+      "transmission": "Manual",
+      "engine": "3.2L Gas V6",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "New Imola Orange Pearl",
+      "location": "Los Angeles, California",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/227653866403?_skw=Acura+NSX&hash=item35013a53a3:g:Np4AAeSwIbdrEos~",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T09:43:52.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T09:43:52.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 167500
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2006 Nissan 350Z Grand Touring 2dr Convertible (3.5L V6 6M)",
+      "year": 2006,
+      "make": "Nissan",
+      "model": "350Z Grand Touring 2dr Convertible",
+      "chassis": "Z33",
+      "trim": "",
+      "price": 19990,
+      "mileage": 38747,
+      "transmission": "Manual 6-Speed",
+      "engine": "3.5L Gas V6",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Red",
+      "location": "Destin, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/287788814502?_skw=Nissan+350Z&hash=item43018cd0a6:g:RUcAAeSwSmdqsNi4",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T08:20:04.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T08:20:04.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 19990
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "1994 Toyota Supra Turbo 2dr Hatchback",
+      "year": 1994,
+      "make": "Toyota",
+      "model": "Supra Turbo 2dr Hatchback",
+      "chassis": "JZA80",
+      "trim": "",
+      "price": 124000,
+      "mileage": 65872,
+      "transmission": "Automatic 4-Speed",
+      "engine": "3.0L Gas I6",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Red",
+      "location": "Destin, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/287788814501?_skw=Toyota+Supra&hash=item43018cd0a5:g:z8EAAeSwaNtqth6j",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T08:20:04.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T08:20:04.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 124000
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "1988 Mazda RX-7 Base 2D Convertible",
+      "year": 1988,
+      "make": "Mazda",
+      "model": "RX-7 Base 2D Convertible",
+      "chassis": "FC3S",
+      "trim": "",
+      "price": 22100,
+      "mileage": 40397,
+      "transmission": "",
+      "engine": "1.3L Gas",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Red",
+      "location": "Miami, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/128241472405?_skw=Mazda+RX-7&hash=item1ddbc99395:g:eDQAAeSwGEVq9~TZ",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T05:49:32.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T05:49:32.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 22100
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2022 Toyota Supra 3.0 Premium-OVER $30K MODS!",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "Supra 3.0 Premium-OVER $30K MODS!",
+      "chassis": "A90",
+      "trim": "",
+      "price": 52995,
+      "mileage": 56357,
+      "transmission": "Automatic",
+      "engine": "3.0L Gas Turbocharged I6",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Tungsten",
+      "location": "Aurora, Illinois",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/327499406089?_skw=Toyota+Supra&hash=item4c407c5b09:g:Ko8AAeSw495q4rsu",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T04:23:40.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T04:23:40.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 52995
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2006 Mitsubishi Lancer RS **1 OWNER, CLEAN FAX, ALL ORIGINAL, 1 OF",
+      "year": 2006,
+      "make": "Mitsubishi",
+      "model": "Lancer RS **1 OWNER",
+      "chassis": "CT9A",
+      "trim": "",
+      "price": 51995,
+      "mileage": 61342,
+      "transmission": "5 Speed Manual",
+      "engine": "2.0L TC I4 double overhead cam (DOHC) 16V",
+      "drivetrain": "AWD",
+      "color": "Rally Red",
+      "location": "Aurora, Illinois",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/327499397161?_skw=Mitsubishi+Lancer+Evolution&hash=item4c407c3829:g:-gwAAeSw43tq9pAc",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T04:16:12.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T04:16:12.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 52995
+        },
+        {
+          "t": "2026-12-11T15:10:41.995Z",
+          "p": 51995
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2005 Nissan 350Z Touring Convertible",
+      "year": 2005,
+      "make": "Nissan",
+      "model": "350Z Touring Convertible",
+      "chassis": "Z33",
+      "trim": "",
+      "price": 25495,
+      "mileage": 26964,
+      "transmission": "5 Speed Automatic",
+      "engine": "3.5L Gas V6",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Pearl White",
+      "location": "Lutz, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/940155188924?_skw=Nissan+350Z&hash=itemdae59db6bc:g:CnkAAeSw0NFrEhOk",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T01:15:33.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T01:15:33.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 25495
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2019 Acura NSX SH-AWD Coupe 2D",
+      "year": 2019,
+      "make": "Acura",
+      "model": "NSX SH-AWD Coupe 2D",
+      "chassis": "NC1",
+      "trim": "",
+      "price": 118895,
+      "mileage": 1400,
+      "transmission": "Automatic, 9-Spd w/Dual-Clutch",
+      "engine": "3.5L Electric and Gas Hybrid V6",
+      "drivetrain": "All Wheel Drive",
+      "color": "",
+      "location": "Hollywood, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/820455247206?_skw=Acura+NSX&hash=itembf06f18d66:g:MR0AAeSwahRqzr8V",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-09T00:28:30.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-09T00:28:30.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-09T11:28:22.548Z",
+          "p": 118895
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2013 Subaru Impreza WRX STI-HUGE $40K BUILD-602HP!",
+      "year": 2013,
+      "make": "Subaru",
+      "model": "Impreza WRX STI-HUGE $40K BUILD-602HP!",
+      "chassis": "GRB",
+      "trim": "",
+      "price": 36995,
+      "mileage": 11101,
+      "transmission": "6 Speed Manual",
+      "engine": "2.5L Gas Turbocharged H4",
+      "drivetrain": "All Wheel Drive",
+      "color": "Tangerine Orange Pearl",
+      "location": "Joliet, Illinois",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/327496208407?_skw=Subaru+WRX+STI&hash=item4c404b9017:g:1AkAAeSwtZFqOftk",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-07T04:43:52.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-07T04:43:52.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-07T08:18:09.076Z",
+          "p": 39995
+        },
+        {
+          "t": "2026-12-10T22:50:18.394Z",
+          "p": 36995
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2021 Nissan GT-R Premium",
+      "year": 2021,
+      "make": "Nissan",
+      "model": "GT-R Premium",
+      "chassis": "R35",
+      "trim": "",
+      "price": 119995,
+      "mileage": 47540,
+      "transmission": "6-Speed Double Clutc",
+      "engine": "3.8L Twin Turbo V6 565hp 467ft. lbs.",
+      "drivetrain": "AWD",
+      "color": "Pearl White Tricoat",
+      "location": "Joliet, Illinois",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/327496175264?_skw=Nissan+GT-R&hash=item4c404b0ea0:g:hXwAAeSwo8dq8UgB",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-07T04:13:05.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-07T04:13:05.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-07T08:18:09.076Z",
+          "p": 124995
+        },
+        {
+          "t": "2026-12-10T22:50:18.394Z",
+          "p": 119995
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "1993 Nissan 300ZX",
+      "year": 1993,
+      "make": "Nissan",
+      "model": "300ZX",
+      "chassis": "Z32",
+      "trim": "",
+      "price": 27500,
+      "mileage": 23796,
+      "transmission": "Manual",
+      "engine": "3.0L Gas V6",
+      "drivetrain": "RWD",
+      "color": "Red",
+      "location": "Mesa, Arizona",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/820446485575?_skw=Nissan+300ZX&hash=itembf066bdc47:g:bc4AAeSwqmZq6mkM",
+      "ends_at": "2026-12-14T02:18:11.000Z",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-07T02:18:11.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-07T02:18:11.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-07T08:18:09.076Z",
+          "p": 27500
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2002 Toyota MR2",
+      "year": 2002,
+      "make": "Toyota",
+      "model": "MR2",
+      "chassis": "ZZW30",
+      "trim": "",
+      "price": 25372,
+      "mileage": 15263,
+      "transmission": "5-Speed Manual",
+      "engine": "1.8L Gas I4",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Liquid Silver",
+      "location": "Glen Ellyn, Illinois",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/407410260767?_skw=Toyota+MR2&hash=item5edb8b3b1f:g:sY8AAeSwwKBq-CpF",
+      "ends_at": "2026-12-14T09:34:09.000Z",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-04T09:34:09.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-04T09:34:09.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-04T20:53:30.501Z",
+          "p": 25372
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "2026 Mazda MX-5 Miata Club 6MT",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "MX-5 Miata Club 6MT",
+      "chassis": "ND",
+      "trim": "",
+      "price": 33979,
+      "mileage": 2009,
+      "transmission": "Manual",
+      "engine": "2.0L Gas I4",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Gray",
+      "location": "Marietta, Georgia",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/117556372200?_skw=Mazda+Miata&hash=item1b5ee7e2e8:g:Sf8AAeSww1FrERgg",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-12-04T07:33:17.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-04T07:33:17.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-12-04T07:57:46.704Z",
+          "p": 33979
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "1993 Mazda RX-7",
+      "year": 1993,
+      "make": "Mazda",
+      "model": "RX-7",
+      "chassis": "FD3S",
+      "trim": "",
+      "price": 39000,
+      "mileage": 85000,
+      "transmission": "Automatic",
+      "engine": "1.3L Gas",
+      "drivetrain": "RWD",
+      "color": "Gray",
+      "location": "Wesley Chapel, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/147680384039?_skw=Mazda+RX-7&hash=item22626fd427:g:eJIAAeSwxW9q1-MR",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-11-14T13:43:51.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-11-14T13:43:51.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-11-14T18:06:07.388Z",
+          "p": 39000
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
+    {
+      "title": "1991 Toyota MR2",
+      "year": 1991,
+      "make": "Toyota",
+      "model": "MR2",
+      "chassis": "SW20",
+      "trim": "",
+      "price": 26900,
+      "mileage": 141669,
+      "transmission": "Manual",
+      "engine": "",
+      "drivetrain": "",
+      "color": "",
+      "location": "Dillsburg, Pennsylvania",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/900089748483?_skw=Toyota+MR2&hash=itemd191879c03:g:Ct4AAeSwnLFq982n",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-13T21:41:37.086Z",
+      "listed_at": "2026-11-14T03:19:26.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-11-14T03:19:26.000Z",
+      "last_seen": "2026-12-13T21:41:58.345Z",
+      "price_history": [
+        {
+          "t": "2026-11-14T06:27:34.704Z",
+          "p": 26900
+        }
+      ],
+      "departed_at": "2026-12-14T14:12:16.642Z"
+    },
     {
       "title": "2010 Nissan GT-R E85 Built by AMS Performance",
       "year": 2010,
@@ -103943,648 +104567,6 @@
         }
       ],
       "departed_at": "2026-10-27T18:04:36.785Z"
-    },
-    {
-      "title": "11k-Mile 2000 Honda S2000",
-      "year": 2000,
-      "make": "Honda",
-      "model": "S2000",
-      "chassis": "AP1",
-      "trim": "",
-      "price": 18000,
-      "mileage": 11000,
-      "transmission": "Manual",
-      "engine": "black convertible soft top",
-      "drivetrain": "",
-      "color": "",
-      "rhd": false,
-      "location": "United States",
-      "source": "Bring a Trailer",
-      "source_url": "https://bringatrailer.com/listing/2000-honda-s2000-299/",
-      "ends_at": "2026-10-27T17:47:00.000Z",
-      "live": true,
-      "scraped_date": "2026-10-27T12:15:28.148Z",
-      "first_seen": "2026-10-20T17:10:36.649Z",
-      "last_seen": "2026-10-27T12:15:48.755Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T17:10:36.649Z",
-          "p": 15000
-        },
-        {
-          "t": "2026-10-22T21:38:20.529Z",
-          "p": 15250
-        },
-        {
-          "t": "2026-10-26T04:50:35.590Z",
-          "p": 15500
-        },
-        {
-          "t": "2026-10-26T13:09:25.462Z",
-          "p": 16000
-        },
-        {
-          "t": "2026-10-26T22:42:02.650Z",
-          "p": 16250
-        },
-        {
-          "t": "2026-10-27T05:09:24.760Z",
-          "p": 17750
-        },
-        {
-          "t": "2026-10-27T12:15:48.755Z",
-          "p": 18000
-        }
-      ],
-      "departed_at": "2026-10-27T18:04:36.785Z"
-    },
-    {
-      "title": "1988 Mazda RX-7 Base",
-      "year": 1988,
-      "make": "Mazda",
-      "model": "RX-7 Base",
-      "chassis": "FC3S",
-      "trim": "",
-      "price": 16900,
-      "mileage": 84503,
-      "transmission": "5-Speed Manual",
-      "engine": "1.3L Gas",
-      "drivetrain": "Rear Wheel Drive",
-      "color": "Sapphire Blue Metallic (5A)",
-      "location": "Scottsdale, Arizona",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/267818919725?_skw=Mazda+RX-7&hash=item3e5b40672d:g:UxgAAeSw5ZZqFYyV",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T12:15:28.703Z",
-      "listed_at": "2026-10-20T16:16:29.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T16:16:29.000Z",
-      "last_seen": "2026-10-27T12:15:48.755Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T17:10:36.649Z",
-          "p": 16900
-        }
-      ],
-      "departed_at": "2026-10-27T18:04:36.785Z"
-    },
-    {
-      "title": "2024 Nissan GT-R T-spec",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "GT-R T-spec",
-      "chassis": "R35",
-      "trim": "",
-      "price": 235990,
-      "mileage": 10700,
-      "transmission": "6-Speed Automatic",
-      "engine": "3.8L Gas V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Pearl White",
-      "location": "New Albany, Indiana",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/287660817841?_skw=Nissan+GT-R&hash=item42f9ebbdb1:g:d0YAAeSwFY1qwAch",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T12:15:28.703Z",
-      "listed_at": "2026-10-20T13:10:19.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T13:10:19.000Z",
-      "last_seen": "2026-10-27T12:15:48.755Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T17:10:36.649Z",
-          "p": 238990
-        },
-        {
-          "t": "2026-10-22T21:38:20.529Z",
-          "p": 235990
-        }
-      ],
-      "departed_at": "2026-10-27T18:04:36.785Z"
-    },
-    {
-      "title": "2021 Toyota Supra 2.0 DINON Performance Exhuast, Carbon Fiber Spoiler",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "Supra 2.0 DINON Performance Exhuast",
-      "chassis": "A90",
-      "trim": "",
-      "price": 42890,
-      "mileage": 40687,
-      "transmission": "8-speed automatic",
-      "engine": "2.0L Gas I4",
-      "drivetrain": "Rear Wheel Drive",
-      "color": "Yellow",
-      "location": "Sterling, Virginia",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/128146401534?_skw=Toyota+Supra&hash=item1dd61ee8fe:g:MykAAeSwZydqn~3f",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T12:15:28.703Z",
-      "listed_at": "2026-10-20T12:23:32.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T12:23:32.000Z",
-      "last_seen": "2026-10-27T12:15:48.755Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T17:10:36.649Z",
-          "p": 42990
-        },
-        {
-          "t": "2026-10-22T17:13:13.459Z",
-          "p": 42890
-        }
-      ],
-      "departed_at": "2026-10-27T18:04:36.785Z"
-    },
-    {
-      "title": "2017 Acura NSX Every Carbon Exterior Option! Ceramic Brakes! Huge 209k Original",
-      "year": 2017,
-      "make": "Acura",
-      "model": "NSX Every Carbon Exterior Option! Ceramic Brakes! Huge 209k Original",
-      "chassis": "NC1",
-      "trim": "",
-      "price": 148813,
-      "mileage": 13791,
-      "transmission": "9-Speed Double Clutch",
-      "engine": "3.5L Electric and Gas Hybrid V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Nouvelle Blue Pearl",
-      "location": "Tampa, Florida",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/820248825366?_skw=Acura+NSX&hash=itembefaa3ce16:g:ztcAAeSwXm5qg3rj",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T12:15:28.703Z",
-      "listed_at": "2026-10-17T15:53:53.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-17T15:53:53.000Z",
-      "last_seen": "2026-10-27T12:15:48.755Z",
-      "price_history": [
-        {
-          "t": "2026-10-17T20:38:29.277Z",
-          "p": 148813
-        }
-      ],
-      "departed_at": "2026-10-27T18:04:36.785Z"
-    },
-    {
-      "title": "2025 Toyota Land Cruiser BASE 1958",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Land Cruiser BASE 1958",
-      "chassis": "J300",
-      "trim": "",
-      "price": 47999,
-      "mileage": 33499,
-      "transmission": "Automatic",
-      "engine": "2.4L Electric and Gas Hybrid I4",
-      "drivetrain": "AWD",
-      "color": "Gray",
-      "location": "Miami, Florida",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/227541704493?_skw=Toyota+Land+Cruiser&hash=item34fa8adf2d:g:WzQAAeSwy1FquTN3",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T12:15:28.703Z",
-      "listed_at": "2026-09-27T15:43:46.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-09-27T15:43:46.000Z",
-      "last_seen": "2026-10-27T12:15:48.755Z",
-      "price_history": [
-        {
-          "t": "2026-10-12T15:30:35.745Z",
-          "p": 47999
-        }
-      ],
-      "departed_at": "2026-10-27T18:04:36.785Z"
-    },
-    {
-      "title": "2024 Nissan GT-R T-spec",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "GT-R T-spec",
-      "chassis": "R35",
-      "trim": "",
-      "price": 279995,
-      "mileage": 336,
-      "transmission": "6-Speed Automatic",
-      "engine": "3.8L Gas V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Midnight",
-      "location": "Orlando, Florida",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/168809596749?_skw=Nissan+GT-R&hash=item274dd6074d:g:IA4AAeSwrdxqvwpc",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T11:37:56.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T11:37:56.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 279995
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2025 Acura Integra A-Spec Tech Package",
-      "year": 2025,
-      "make": "Acura",
-      "model": "Integra A-Spec Tech Package",
-      "chassis": "DE4",
-      "trim": "",
-      "price": 29395,
-      "mileage": 35929,
-      "transmission": "CVT",
-      "engine": "1.5L Gas I4",
-      "drivetrain": "Front Wheel Drive",
-      "color": "Apex Blue Pearl",
-      "location": "Greensboro, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327417535180?_skw=Acura+Integra&hash=item4c3b9b1acc:g:~~MAAeSwDgxp8t~E",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T05:46:04.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T05:46:04.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 29395
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2025 Toyota Land Cruiser 1958",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Land Cruiser 1958",
-      "chassis": "J300",
-      "trim": "",
-      "price": 55990,
-      "mileage": 15689,
-      "transmission": "8-Speed Automatic",
-      "engine": "2.4L Electric and Gas Hybrid I4",
-      "drivetrain": "Rear Wheel Drive w/4x4",
-      "color": "Black",
-      "location": "Reidsville, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/920063014171?_skw=Toyota+Land+Cruiser&hash=itemd63807751b:g:cDgAAeSwnBlqvwoN",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T05:40:04.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T05:40:04.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 55990
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2023 Acura Integra Base",
-      "year": 2023,
-      "make": "Acura",
-      "model": "Integra Base",
-      "chassis": "DE4",
-      "trim": "",
-      "price": 25125,
-      "mileage": 47602,
-      "transmission": "CVT",
-      "engine": "1.5L Gas I4",
-      "drivetrain": "Front Wheel Drive",
-      "color": "Liquid Carbon Metallic",
-      "location": "Reidsville, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/920063012210?_skw=Acura+Integra&hash=itemd638076d72:g:wDwAAeSwG3Jqvwo3",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T05:39:18.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T05:39:18.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 25125
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2023 Acura Integra Base",
-      "year": 2023,
-      "make": "Acura",
-      "model": "Integra Base",
-      "chassis": "DE4",
-      "trim": "",
-      "price": 25802,
-      "mileage": 30424,
-      "transmission": "CVT",
-      "engine": "1.5L Gas I4",
-      "drivetrain": "Front Wheel Drive",
-      "color": "Lunar Silver Metallic",
-      "location": "Reidsville, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/920063012225?_skw=Acura+Integra&hash=itemd638076d81:g:-AkAAeSwtjZqvwna",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T05:39:18.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T05:39:18.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 25802
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2025 Acura Integra Base",
-      "year": 2025,
-      "make": "Acura",
-      "model": "Integra Base",
-      "chassis": "DE4",
-      "trim": "",
-      "price": 27795,
-      "mileage": 12863,
-      "transmission": "CVT",
-      "engine": "1.5L Gas I4",
-      "drivetrain": "Front Wheel Drive",
-      "color": "Platinum White Pearl",
-      "location": "Greensboro, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327417499931?_skw=Acura+Integra&hash=item4c3b9a911b:g:-uYAAeSwi0RqRcOP",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T05:20:34.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T05:20:34.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 27795
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2024 Toyota Land Cruiser 1958",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Land Cruiser 1958",
-      "chassis": "J300",
-      "trim": "",
-      "price": 48250,
-      "mileage": 69361,
-      "transmission": "8-Speed Automatic",
-      "engine": "2.4L Electric and Gas Hybrid I4",
-      "drivetrain": "Rear Wheel Drive w/4x4",
-      "color": "Meteor",
-      "location": "Greensboro, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327417499660?_skw=Toyota+Land+Cruiser&hash=item4c3b9a900c:g:EkAAAeSwnN9qYXAj",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T05:20:15.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T05:20:15.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 48250
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2016 Toyota Land Cruiser Base",
-      "year": 2016,
-      "make": "Toyota",
-      "model": "Land Cruiser Base",
-      "chassis": "J200",
-      "trim": "",
-      "price": 38795,
-      "mileage": 183116,
-      "transmission": "8-Speed Automatic with Sequential Shift",
-      "engine": "5.7L Gas V8",
-      "drivetrain": "Rear Wheel Drive w/4x4",
-      "color": "Classic Silver Metallic",
-      "location": "Greensboro, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327417497276?_skw=Toyota+Land+Cruiser&hash=item4c3b9a86bc:g:EmMAAeSwNRxqUE1J",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-22T05:17:26.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-22T05:17:26.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-22T11:56:18.276Z",
-          "p": 38795
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2017 Mazda MX-5 Miata Launch Edition",
-      "year": 2017,
-      "make": "Mazda",
-      "model": "MX-5 Miata Launch Edition",
-      "chassis": "ND",
-      "trim": "",
-      "price": 23470,
-      "mileage": 48495,
-      "transmission": "Manual",
-      "engine": "2.0L Gas I4",
-      "drivetrain": "Rear Wheel Drive",
-      "color": "Machine Gray",
-      "location": "Costa Mesa, California",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/800816497864?_skw=Mazda+Miata&hash=itemba746204c8:g:e2IAAeSw7tFqvNYC",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-20T09:34:24.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T09:34:24.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T11:41:31.989Z",
-          "p": 23970
-        },
-        {
-          "t": "2026-10-21T11:52:42.118Z",
-          "p": 23470
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "1984 Toyota Land Cruiser",
-      "year": 1984,
-      "make": "Toyota",
-      "model": "Land Cruiser",
-      "chassis": "FJ60",
-      "trim": "",
-      "price": 36900,
-      "mileage": 101406,
-      "transmission": "4-Speed Manual",
-      "engine": "4.2L Gas I6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Copper Metallic",
-      "location": "Grand Rapids, Michigan",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/880033939692?_skw=Toyota+Land+Cruiser&hash=itemcce61c40ec:g:aaAAAeSwhlNqxLEa",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-20T08:29:25.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T08:29:25.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T11:41:31.989Z",
-          "p": 36900
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "1988 Mazda RX-7 Turbo 10th Anniversary",
-      "year": 1988,
-      "make": "Mazda",
-      "model": "RX-7 Turbo 10th Anniversary",
-      "chassis": "FC3S",
-      "trim": "",
-      "price": 17900,
-      "mileage": 210596,
-      "transmission": "5-Speed Manual",
-      "engine": "1.3L Gas",
-      "drivetrain": "Rear Wheel Drive",
-      "color": "Crystal White",
-      "location": "Grand Rapids, Michigan",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/147643758568?_skw=Mazda+RX-7&hash=item226040f7e8:g:5qEAAeSwRsBq1wqe",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-20T06:33:10.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T06:33:10.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T11:41:31.989Z",
-          "p": 17900
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2012 Subaru Impreza STi",
-      "year": 2012,
-      "make": "Subaru",
-      "model": "Impreza STi",
-      "chassis": "GRB",
-      "trim": "",
-      "price": 54900,
-      "mileage": 28024,
-      "transmission": "6 Speed Manual",
-      "engine": "2.5L Gas H4",
-      "drivetrain": "All Wheel Drive",
-      "color": "White",
-      "location": "Charlotte, North Carolina",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/800815977704?_skw=Subaru+WRX+STI&hash=itemba745a14e8:g:RyMAAeSwnyhqsaBi",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-20T06:28:23.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T06:28:23.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T11:41:31.989Z",
-          "p": 54900
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
-    },
-    {
-      "title": "2015 Nissan GT-R Black Edition with Upgrades",
-      "year": 2015,
-      "make": "Nissan",
-      "model": "GT-R Black Edition with Upgrades",
-      "chassis": "R35",
-      "trim": "",
-      "price": 107991,
-      "mileage": 40371,
-      "transmission": "Automatic",
-      "engine": "3.8L Gas V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "White",
-      "location": "Dallas, Texas",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/227575142170?_skw=Nissan+GT-R&hash=item34fc89171a:g:x0UAAeSwd3NqrXw0",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-10-27T05:08:42.568Z",
-      "listed_at": "2026-10-20T06:13:54.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-20T06:13:54.000Z",
-      "last_seen": "2026-10-27T05:09:24.760Z",
-      "price_history": [
-        {
-          "t": "2026-10-20T11:41:31.989Z",
-          "p": 107991
-        }
-      ],
-      "departed_at": "2026-10-27T12:15:48.755Z"
     }
   ]
 }
