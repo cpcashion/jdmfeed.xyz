@@ -1,6 +1,334 @@
 {
-  "updated": "2026-12-25T22:58:20.353Z",
+  "updated": "2026-12-26T05:57:01.825Z",
   "listings": [
+    {
+      "title": "2007 Mazda MX-5 Miata Sport Convertible 2D",
+      "year": 2007,
+      "make": "Mazda",
+      "model": "MX-5 Miata Sport Convertible 2D",
+      "chassis": "NC",
+      "trim": "",
+      "price": 6500,
+      "mileage": 150075,
+      "transmission": "Automatic",
+      "engine": "2.0L Gas I4",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Gray",
+      "location": "Gaffney, South Carolina",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/860257605418?_skw=Mazda+Miata&hash=itemc84b59572a:g:3AcAAeSwf55qpJZk",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-23T01:07:51.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-23T01:07:51.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-23T06:04:28.182Z",
+          "p": 6500
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2017 Nissan GT-R Premium",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "GT-R Premium",
+      "chassis": "R35",
+      "trim": "",
+      "price": 99990,
+      "mileage": 64000,
+      "transmission": "6-Speed Automatic",
+      "engine": "3.8L Gas V6",
+      "drivetrain": "All Wheel Drive",
+      "color": "Pearl White",
+      "location": "Orlando, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/168940027857?_skw=Nissan+GT-R&hash=item27559c3fd1:g:hygAAeSweKtqJ28F",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-21T02:59:21.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-21T02:59:21.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-21T05:44:15.091Z",
+          "p": 99990
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2025 Toyota Land Cruiser 1958",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Land Cruiser 1958",
+      "chassis": "J300",
+      "trim": "",
+      "price": 55240,
+      "mileage": 28145,
+      "transmission": "8-Speed Automatic",
+      "engine": "2.4L Electric and Gas Hybrid Turbocharged I4",
+      "drivetrain": "Rear Wheel Drive w/4x4",
+      "color": "Ice",
+      "location": "Reidsville, North Carolina",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/920277655583?_skw=Toyota+Land+Cruiser&hash=itemd644d2a01f:g:3lUAAeSwQX1q4Pr9",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-21T02:47:57.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-21T02:47:57.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-21T05:44:15.091Z",
+          "p": 55240
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2026 Toyota Land Cruiser Base",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Land Cruiser Base",
+      "chassis": "J300",
+      "trim": "",
+      "price": 66450,
+      "mileage": 15811,
+      "transmission": "8-Speed Automatic",
+      "engine": "2.4L Electric and Gas Hybrid Turbocharged I4",
+      "drivetrain": "Rear Wheel Drive w/4x4",
+      "color": "Pearl",
+      "location": "Greensboro, North Carolina",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/327518475170?_skw=Toyota+Land+Cruiser&hash=item4c419f53a2:g:DzEAAeSw2chrJiOQ",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-21T02:33:14.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-21T02:33:14.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-21T05:44:15.091Z",
+          "p": 66450
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2021 Mazda MX-5 Miata Club",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "MX-5 Miata Club",
+      "chassis": "ND",
+      "trim": "",
+      "price": 28450,
+      "mileage": 25916,
+      "transmission": "6-Speed Manual",
+      "engine": "2.0L Gas I4",
+      "drivetrain": "Rear Wheel Drive",
+      "color": "Gray",
+      "location": "Greensboro, North Carolina",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/327518462514?_skw=Mazda+Miata&hash=item4c419f2232:g:I4cAAeSwqlJrE64E",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-21T02:27:22.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-21T02:27:22.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-21T05:44:15.091Z",
+          "p": 28450
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "1990 Nissan 300ZX 2+2 - 83K MILES - WELL PRESERVED - UNMODIFIED -CLEAN CARFAX",
+      "year": 1990,
+      "make": "Nissan",
+      "model": "300ZX 2+2 - 83K MILES - WELL PRESERVED - UNMODIFIED -CLEAN CARFAX",
+      "chassis": "Z32",
+      "trim": "",
+      "price": 15800,
+      "mileage": 83988,
+      "transmission": "Manual",
+      "engine": "3L V6 24V",
+      "drivetrain": "RWD",
+      "color": "Gray",
+      "location": "Pompano Beach, Florida",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/377751042901?_skw=Nissan+300ZX&hash=item57f3b77b55:g:ijQAAeSwHi1rKGrb",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-20T23:55:03.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-20T23:55:03.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-21T05:44:15.091Z",
+          "p": 15800
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2027 Toyota Land Cruiser",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "chassis": "J300",
+      "trim": "",
+      "price": 67880,
+      "mileage": 301,
+      "transmission": "8-Speed A/T",
+      "engine": "2.4L Electric and Gas Hybrid Turbocharged I4",
+      "drivetrain": "Rear Wheel Drive w/4x4",
+      "color": "Ice Cap",
+      "location": "Sacramento, California",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/820506633220?_skw=Toyota+Land+Cruiser&hash=itembf0a01a404:g:WWcAAeSwk7Nq4J2H",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-20T23:35:56.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-20T23:35:56.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-21T05:44:15.091Z",
+          "p": 68920
+        },
+        {
+          "t": "2026-12-23T06:04:28.182Z",
+          "p": 67880
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2014 Nissan GT-R Track Edition",
+      "year": 2014,
+      "make": "Nissan",
+      "model": "GT-R Track Edition",
+      "chassis": "R35",
+      "trim": "",
+      "price": 108990,
+      "mileage": 50647,
+      "transmission": "6-Speed Automatic",
+      "engine": "3.8L Gas V6",
+      "drivetrain": "All Wheel Drive",
+      "color": "Jet Black",
+      "location": "New Albany, Indiana",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/287806112393?_skw=Nissan+GT-R&hash=item430294c289:g:FJwAAeSwIG5qwAca",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-19T03:52:50.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-19T03:52:50.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-19T05:17:01.026Z",
+          "p": 109990
+        },
+        {
+          "t": "2026-12-20T21:39:05.869Z",
+          "p": 108990
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2017 Acura NSX Base",
+      "year": 2017,
+      "make": "Acura",
+      "model": "NSX Base",
+      "chassis": "NC1",
+      "trim": "",
+      "price": 155990,
+      "mileage": 7314,
+      "transmission": "9-Speed Dual-Clutch Automatic",
+      "engine": "3.5L Electric and Gas Hybrid Turbocharged V6",
+      "drivetrain": "All Wheel Drive",
+      "color": "Berlina Black",
+      "location": "New Albany, Indiana",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/287805969689?_skw=Acura+NSX&hash=item4302929519:g:2gQAAeSwuXlq5UTf",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-19T02:35:43.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-19T02:35:43.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-19T05:17:01.026Z",
+          "p": 155990
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
+    {
+      "title": "2017 Acura NSX Base",
+      "year": 2017,
+      "make": "Acura",
+      "model": "NSX Base",
+      "chassis": "NC1",
+      "trim": "",
+      "price": 149990,
+      "mileage": 10255,
+      "transmission": "9-Speed Manual",
+      "engine": "3.5L Electric and Gas Hybrid Turbocharged V6",
+      "drivetrain": "All Wheel Drive",
+      "color": "Berlina Black",
+      "location": "New Albany, Indiana",
+      "source": "eBay Motors",
+      "source_url": "https://www.ebay.com/itm/287805967037?_skw=Acura+NSX&hash=item4302928abd:g:JZMAAeSwzsVrHLGC",
+      "ends_at": "",
+      "live": true,
+      "scraped_date": "2026-12-25T22:58:01.043Z",
+      "listed_at": "2026-12-19T02:32:20.000Z",
+      "rhd": false,
+      "enriched": 3,
+      "first_seen": "2026-12-19T02:32:20.000Z",
+      "last_seen": "2026-12-25T22:58:20.353Z",
+      "price_history": [
+        {
+          "t": "2026-12-19T05:17:01.026Z",
+          "p": 149990
+        }
+      ],
+      "departed_at": "2026-12-26T05:57:01.825Z"
+    },
     {
       "title": "1989 Mazda RX-7",
       "year": 1989,
@@ -103138,342 +103466,6 @@
         {
           "t": "2026-10-31T05:45:39.783Z",
           "p": 38995
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2005 Mitsubishi Lancer Evolution VIII",
-      "year": 2005,
-      "make": "Mitsubishi",
-      "model": "Lancer Evolution VIII",
-      "chassis": "CT9A",
-      "trim": "",
-      "price": 69995,
-      "mileage": 4840,
-      "transmission": "5 Speed Manual",
-      "engine": "2.0L Gas I4",
-      "drivetrain": "All Wheel Drive",
-      "color": "GRAY",
-      "location": "Joliet, Illinois",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327431422948?_skw=Mitsubishi+Lancer+Evolution&hash=item4c3c6f03e4:g:54kAAeSwusVqpMZy",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T03:35:04.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T03:35:04.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 69995
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2014 Nissan GT-R Track Edition-RARE-SHOWROOM CONDITION!",
-      "year": 2014,
-      "make": "Nissan",
-      "model": "GT-R Track Edition-RARE-SHOWROOM CONDITION!",
-      "chassis": "R35",
-      "trim": "",
-      "price": 124995,
-      "mileage": 6834,
-      "transmission": "6-Speed Double Clutc",
-      "engine": "3.8L Gas V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Jet Black",
-      "location": "Joliet, Illinois",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327431421676?_skw=Nissan+GT-R&hash=item4c3c6efeec:g:1ysAAeSwpCRqpMZ-",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T03:34:39.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T03:34:39.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 124995
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2009 Nissan GT-R Premium",
-      "year": 2009,
-      "make": "Nissan",
-      "model": "GT-R Premium",
-      "chassis": "R35",
-      "trim": "",
-      "price": 89995,
-      "mileage": 6468,
-      "transmission": "6-Speed Double Clutc",
-      "engine": "3.8L Gas Turbocharged V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Super Silver",
-      "location": "Joliet, Illinois",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327431421299?_skw=Nissan+GT-R&hash=item4c3c6efd73:g:jFcAAeSwAwdqpMae",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T03:34:21.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T03:34:21.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 89995
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2014 Nissan GT-R Premium",
-      "year": 2014,
-      "make": "Nissan",
-      "model": "GT-R Premium",
-      "chassis": "R35",
-      "trim": "",
-      "price": 86995,
-      "mileage": 54784,
-      "transmission": "6 Speed Automatic",
-      "engine": "3.8L Gas Turbocharged V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Pearl White",
-      "location": "Joliet, Illinois",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/327431421303?_skw=Nissan+GT-R&hash=item4c3c6efd77:g:ln4AAeSwnsxqpMaH",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T03:34:21.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T03:34:21.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 86995
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2021 Toyota Supra Premium",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "Supra Premium",
-      "chassis": "A90",
-      "trim": "",
-      "price": 43795,
-      "mileage": 42562,
-      "transmission": "Auto",
-      "engine": "3.0L Gas I6",
-      "drivetrain": "Rear Wheel Drive",
-      "color": "Yellow",
-      "location": "Jacksonville, Florida",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/880066964790?_skw=Toyota+Supra&hash=itemcce8142d36:g:uZEAAeSw8vVqUwJ0",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T03:18:25.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T03:18:25.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 43845
-        },
-        {
-          "t": "2026-11-05T06:50:48.432Z",
-          "p": 43795
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2013 Nissan GT-R Black Edition",
-      "year": 2013,
-      "make": "Nissan",
-      "model": "GT-R Black Edition",
-      "chassis": "R35",
-      "trim": "",
-      "price": 105990,
-      "mileage": 35348,
-      "transmission": "6-Speed Automatic",
-      "engine": "3.8L Gas V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Deep Blue Pearl",
-      "location": "New Albany, Indiana",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/287693368075?_skw=Nissan+GT-R&hash=item42fbdc6b0b:g:8joAAeSwCcBqwAcW",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T02:50:15.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T02:50:15.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 105990
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2016 Nissan GT-R Premium",
-      "year": 2016,
-      "make": "Nissan",
-      "model": "GT-R Premium",
-      "chassis": "R35",
-      "trim": "",
-      "price": 120990,
-      "mileage": 13476,
-      "transmission": "6-Speed Automatic",
-      "engine": "3.8L Gas V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Red",
-      "location": "New Albany, Indiana",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/287693368078?_skw=Nissan+GT-R&hash=item42fbdc6b0e:g:-fsAAeSw1MJqwAbm",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T02:50:15.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T02:50:15.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 125990
-        },
-        {
-          "t": "2026-11-05T06:50:48.432Z",
-          "p": 123990
-        },
-        {
-          "t": "2026-11-06T06:51:05.927Z",
-          "p": 120990
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2017 Acura NSX Base",
-      "year": 2017,
-      "make": "Acura",
-      "model": "NSX Base",
-      "chassis": "NC1",
-      "trim": "",
-      "price": 140990,
-      "mileage": 17225,
-      "transmission": "9-Speed Manual",
-      "engine": "3.5L Electric and Gas Hybrid V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "",
-      "location": "New Albany, Indiana",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/287693367948?_skw=Acura+NSX&hash=item42fbdc6a8c:g:UxkAAeSwbAVqwAcW",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T02:50:11.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T02:50:11.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 145990
-        },
-        {
-          "t": "2026-11-06T06:51:05.927Z",
-          "p": 140990
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2014 Nissan GT-R Track Edition",
-      "year": 2014,
-      "make": "Nissan",
-      "model": "GT-R Track Edition",
-      "chassis": "R35",
-      "trim": "",
-      "price": 115990,
-      "mileage": 50647,
-      "transmission": "6-Speed Automatic",
-      "engine": "3.8L Gas V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Jet Black",
-      "location": "New Albany, Indiana",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/287693367946?_skw=Nissan+GT-R&hash=item42fbdc6a8a:g:FJwAAeSwIG5qwAca",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T02:50:10.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T02:50:10.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 115990
-        }
-      ],
-      "departed_at": "2026-11-07T06:01:36.608Z"
-    },
-    {
-      "title": "2017 Acura NSX Base",
-      "year": 2017,
-      "make": "Acura",
-      "model": "NSX Base",
-      "chassis": "NC1",
-      "trim": "",
-      "price": 158990,
-      "mileage": 7314,
-      "transmission": "9-Speed Manual",
-      "engine": "3.5L Electric and Gas Hybrid Turbocharged V6",
-      "drivetrain": "All Wheel Drive",
-      "color": "Berlina Black",
-      "location": "New Albany, Indiana",
-      "source": "eBay Motors",
-      "source_url": "https://www.ebay.com/itm/287693254998?_skw=Acura+NSX&hash=item42fbdab156:g:2gQAAeSwuXlq5UTf",
-      "ends_at": "",
-      "live": true,
-      "scraped_date": "2026-11-06T19:26:18.165Z",
-      "listed_at": "2026-10-31T01:33:33.000Z",
-      "rhd": false,
-      "enriched": 3,
-      "first_seen": "2026-10-31T01:33:33.000Z",
-      "last_seen": "2026-11-06T19:26:40.428Z",
-      "price_history": [
-        {
-          "t": "2026-10-31T05:45:39.783Z",
-          "p": 158990
         }
       ],
       "departed_at": "2026-11-07T06:01:36.608Z"
